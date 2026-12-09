@@ -1,4 +1,4 @@
-# Two Stars — Partner Got the Lap, the Bed and My Hallway: One-Room Cat, Poor Trade
+# One Star — He Paid $200 to Be Replaced at Breakfast: The Robot Has Never Forgotten. He Has. Twice.
 
 [![make.fun](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 [![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/emasinves0-commits/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
@@ -8,14 +8,13 @@ This repository holds an entry for a make.fun bounty that asks for
 one line, at most 199 characters: the review a cat would write
 about its human's life choices, in the cat's own voice. The entry
 opens with the star rating a review is expected to carry, then
-audits one concrete human decision — bringing home a new
-partner — in the currency a cat actually counts: territory. The
-partner's gains are itemised the way a cat keeps accounts: a
-lap, a side of the bed, and the hallway claimed as feline
-property. The verdict compresses the cat into a single room,
-and the line closes by judging the whole arrangement in two
-words — a poor trade — so the turn lands where the sentence
-ends.
+audits one concrete human decision — spending $200 on a robot
+feeder to outsource the cat's 7:00 breakfast. The cat's evidence
+is feline: a scream at 6:59, one minute before service, and
+sitting on the machine so it knows its rank. The verdict is a
+grudge ledger: the robot has never forgotten a meal; the human
+has. Twice. The line stops on the count, so the turn lands where
+the sentence ends.
 
 ## What the program does
 
