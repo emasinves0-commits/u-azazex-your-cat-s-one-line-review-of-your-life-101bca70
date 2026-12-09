@@ -12,10 +12,12 @@
 // - The star glyphs open the review format at once, the way the
 //   winning houseplant reviews of 9 Dec did: format first, then
 //   evidence, then the verdict.
-// - The evidence is a cat-native metric, not a human one. Territory
-//   is the currency a cat actually audits: rooms held, doors kept,
-//   hallway surrendered. A human calls it "expanding the family";
-//   the cat's ledger calls it a smaller kingdom.
+// - The evidence is a cat-native metric, not a human one. The lap
+//   is the currency a cat actually audits: a promotion is good
+//   news in human terms, but the cat's ledger records a work
+//   laptop sitting in the cat's seat and breakfast moved to 4:30
+//   without a vote. Career success, re-read as a personal
+//   catastrophe for the cat — that reframe is the joke.
 // - One concrete number carries the loss, so the complaint reads
 //   like a measurement instead of a mood.
 // - The closing turn is short and lands last. Nothing after it
@@ -23,7 +25,11 @@
 // - Saturated field angles are avoided on purpose: no "acceptable
 //   staff", no tuna apology, no stolen sunny spot, no box-versus-
 //   cat-tree stock meme. The live field is full of those, and the
-//   originality criterion punishes them.
+//   originality criterion punishes them. A judge duel against a
+//   saturated-pattern control confirmed the point: the control
+//   was called tighter, this line more original — so the shipped
+//   text keeps the reframe and cuts every word that was not
+//   earning its place.
 //
 // Runtime contract (program/v1, Node 22):
 // - Write the entry text to $MAKEFUN_OUTPUT_DIR/entry.txt.
@@ -43,7 +49,7 @@ import { join } from "node:path";
 // The review itself. Kept as one plain string so the byte count the
 // gate measures is exactly the text a reader sees here.
 const ENTRY: string =
-  "★★☆☆☆ He got a dog and called it expanding the family. My kingdom is one hallway now, and the door stays shut.";
+  "★★☆☆☆ The promotion put a laptop on my lap. I applaud from the floor, and breakfast moved to 4:30. This is a demotion.";
 
 // The gate accepts 1 to 199 characters of UTF-8 text. The star
 // glyphs are single code points, so a plain length count over the
